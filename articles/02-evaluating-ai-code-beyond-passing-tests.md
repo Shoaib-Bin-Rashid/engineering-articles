@@ -2,7 +2,7 @@
 
 When reviewing AI-generated pull requests, the most dangerous patches are not the ones that fail to compile. Broken imports and syntax errors are caught immediately. The real operational risk comes from **plausible, idiomatic implementations that pass standard happy-path tests while silently violating production invariants**.
 
-While authoring 90 candidate implementations across 45 tasks in [CodeJudge-Lab](https://github.com/Shoaib-Bin-Rashid/codejudge-lab), seven recurring failure patterns stood out across Python, C++17, and TypeScript. Here are five concrete examples showing why naive test suites miss them and what targeted evaluation tests must assert instead.
+While authoring 100 candidate implementations across 50 tasks in [CodeJudge-Lab](https://github.com/Shoaib-Bin-Rashid/codejudge-lab) (`v1.1.0`), automated calibration (`runner/calibration.py`) revealed that **48 of 50 (`96.0%`)** subtly flawed candidates still pass `>= 50%` of unit tests (up to `81.8%` on `cpp_15_monotonic_percentile_tracker`). Seven recurring failure patterns stood out across Python, C++17, and TypeScript. Here are five concrete examples showing why naive test suites miss them and what targeted evaluation tests must assert instead.
 
 ---
 
