@@ -6,7 +6,7 @@ Technical write-ups grounded directly in verified implementations, automated tes
 
 | # | Title | Primary Project / Evidence | File |
 | :---: | :--- | :--- | :--- |
-| 1 | **How I Built a Reproducible Multi-Language Code Evaluation Benchmark** | [CodeJudge-Lab](https://github.com/Shoaib-Bin-Rashid/codejudge-lab) (30 tasks, 246 tests, 90 runs) | [01-reproducible-code-evaluation-benchmark.md](articles/01-reproducible-code-evaluation-benchmark.md) |
+| 1 | **How I Built a Reproducible Multi-Language Code Evaluation Benchmark** | [CodeJudge-Lab](https://github.com/Shoaib-Bin-Rashid/codejudge-lab) (45 tasks, 368 tests, 135 runs) | [01-reproducible-code-evaluation-benchmark.md](articles/01-reproducible-code-evaluation-benchmark.md) |
 | 2 | **Evaluating AI-Generated Code Beyond Passing Happy-Path Tests** | [CodeJudge-Lab](https://github.com/Shoaib-Bin-Rashid/codejudge-lab) (7-category failure taxonomy) | [02-evaluating-ai-code-beyond-passing-tests.md](articles/02-evaluating-ai-code-beyond-passing-tests.md) |
 | 3 | **Lessons from Exhaustively Testing 3,840 Application Power States** | [MacPulse](https://github.com/Shoaib-Bin-Rashid/MacPulse) (Objective-C, AppKit, IOKit) | [03-lessons-from-testing-3840-application-states.md](articles/03-lessons-from-testing-3840-application-states.md) |
 | 4 | **Preventing Data Leakage and Selection Bias in ML Security Experiments** | DNS Data Exfiltration Detection Thesis (RUET CSE) | [04-preventing-data-leakage-in-ml-experiments.md](articles/04-preventing-data-leakage-in-ml-experiments.md) |
