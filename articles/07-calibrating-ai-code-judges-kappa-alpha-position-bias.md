@@ -14,7 +14,7 @@ Cohen's Kappa corrects for chance agreement:
 
 $$\kappa = \frac{p_o - p_e}{1 - p_e}$$
 
-In CodeJudge-Lab's 20-task multi-rater calibration batch (`data/calibration_annotations.jsonl`), `runner/calibration.py` computes **`cohens_kappa_pass_fail = 0.8936`** (exceeding our `>= 0.80` strong-agreement gate).
+In CodeJudge-Lab's 20-task **synthetic calibration demonstration fixture** (`data/calibration_annotations.jsonl` — synthetic data used to test the statistical formulas, not an independent human-rater panel), `runner/calibration.py` computes **`cohens_kappa_pass_fail = 0.8936`** (exceeding our `>= 0.80` formula-check gate).
 
 ---
 
